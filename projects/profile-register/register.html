@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="th">
+
+
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>โปรไฟล์ของฉัน</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+
+<body>
+  <header>
+    <h1>ชมรม</h1>
+    <p>โรงเรียนสาธิตแห่งมหาวิทยาลัยธรรมศาสตร์</p>
+  </header>
+
+
+  <nav>
+    <a href="index.html">โปรไฟล์</a>
+    <a href="register.html">สมัครชมรม</a>
+  </nav>
+
+
+  <main>
+    <section id="form">
+      <form method="get">
+        <p>
+          <label for="nickname">ชื่อ-นามสกุล</label><br>
+          <input type="text" id="nickname" name="nickname" 
+          placeholder="เช่น สุภนัย ปักษี" required> 
+        </p>
+
+        <p>
+          <label for="email">อีเมล</label><br>
+          <input type="email" id="email" name="email" 
+          placeholder="myemail@example.com" required>
+        </p>
+
+        <p>
+          ชั้นเรียน <br>
+          <input type="radio" id="m4" name="grade" value="m4" required>
+          <label for="m4">ม.4</label>
+          <input type="radio" id="m5" name="grade" value="m5">
+          <label for="m5">ม.5</label>
+          <input type="radio" id="m6" name="grade" value="m6">
+          <label for="m6">ม.6</label>
+        </p>
+
+        <p>
+          <label for="time">ว่างช่วงไหน</label><br>
+          <select id="time" name="time">
+          <option value="select-date">--เลือกวันและเวลา--</option>
+          <option value="monday">จันทร์ หลังเลิกเรียน</option>
+          <option value="wednesday">พุธ หลังเลิกเรียน</option>
+          <option value="saturday">เสาร์ ช่วงเช้า</option>
+          </select>
+        </p>
+
+        <p>
+          <label for="reason">ทำไมอยากเข้าชมรม</label><br>
+          <textarea id="reason" name="reason" rows="4" cols="40"></textarea>
+        </p>
+        <button type="submit">สมัคร</button>
+      </form>
+    </section>
+  </main>
+
+
+  <footer>
+    <h3>ติดต่อฉันได้ที่</h3>
+    <p>โรงเรียนสาธิตแห่งมหาวิทยาลัยธรรมศาสตร์<br>
+      Email: supanai.pakse@dome.tu.ac.th</p>
+  </footer>
+
+</body>
+</html>
