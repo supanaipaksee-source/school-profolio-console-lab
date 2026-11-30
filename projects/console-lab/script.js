@@ -60,7 +60,7 @@ console.log(
     `ภารกิจ 5: ${me.name} มีทักษะ ${skillCount} อย่าง`
 );
 
-const friend = [
+const friends = [
     { name: "ต้นไผ่", score: 69},
     { name: "ต้นกล้า", score: 80},
     { name: "ที", score: 42},
